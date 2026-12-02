@@ -24,8 +24,8 @@
 
 :root {
   /* Paleta principal */
-  --cream: #FBF7EE;
-  --cream-dark: #F0E9DA;
+  --cream: #ffffff;
+  --cream-dark: #ffffff;
   --green: #2E5E45;
   --green-dark: #1D3B2C;
   --green-soft: #E6EDDF;
@@ -296,7 +296,7 @@ section[id] {
   top: 0;
   z-index: 100;
   border-bottom: 1px solid rgba(38, 48, 42, 0.08);
-  background-color: rgba(251, 247, 238, 0.96);
+  background-color: rgba(255, 255, 255, 0.753);
   backdrop-filter: blur(12px);
 }
 
@@ -726,7 +726,7 @@ section[id] {
 
 .donate__intro p:not(.eyebrow) {
   max-width: 52ch;
-  color: rgba(255, 255, 255, 0.76);
+  color: rgba(241, 241, 241, 0.76);
 }
 
 .donate__photo {
